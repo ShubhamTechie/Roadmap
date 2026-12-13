@@ -1,0 +1,376 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2491 >>
+stream
+0 G 0 g
+BT /F2 17 Tf 42 750 Td (JAVA BACKEND - FULL STACK + AI) Tj ET
+BT /F1 10 Tf 42 730 Td (A practical roadmap for an experienced Java backend developer) Tj ET
+1 w 42 718 m 570 718 l S
+BT /F2 10 Tf 42 696 Td (TARGET ROLE) Tj ET
+BT /F1 8.7 Tf 50 679 Td (Java Full Stack Developer with AI integration | Approx. 5-year experience level) Tj ET
+BT /F2 10 Tf 42 658 Td (OUTCOME) Tj ET
+BT /F1 8.7 Tf 50 641 Td (Build, secure, test, deploy, and operate enterprise applications with Java/Spring Boot,) Tj ET
+BT /F1 8.7 Tf 50 628 Td (React/TypeScript, microservices, cloud infrastructure, and production-ready AI features.) Tj ET
+BT /F2 10 Tf 42 607 Td (THE LEARNING PATH) Tj ET
+BT /F1 8.7 Tf 50 590 Td (1. Advanced Java and engineering fundamentals) Tj ET
+BT /F1 8.7 Tf 50 577 Td (2. Spring Boot, security, microservices, Kafka, and system design) Tj ET
+BT /F1 8.7 Tf 50 564 Td (3. React, TypeScript, and frontend application development) Tj ET
+BT /F1 8.7 Tf 50 551 Td (4. LLM integration, Spring AI / LangChain4j, embeddings, and RAG) Tj ET
+BT /F1 8.7 Tf 50 538 Td (5. Databases, caching, testing, cloud, CI/CD, and observability) Tj ET
+BT /F2 10 Tf 42 517 Td (HOW TO USE THIS ROADMAP) Tj ET
+BT /F1 8.7 Tf 50 500 Td (Treat the sequence as a guide, not a checklist to memorize. Build working features at) Tj ET
+BT /F1 8.7 Tf 50 487 Td (each stage. Since you already have backend experience, spend more time on frontend,) Tj ET
+BT /F1 8.7 Tf 50 474 Td (AI integration, production architecture, and explaining trade-offs in interviews.) Tj ET
+BT /F1 8.7 Tf 50 453 Td (Suggested commitment: 2-3 focused hours per day for about six months. Adjust based) Tj ET
+BT /F1 8.7 Tf 50 440 Td (on your current strengths and project workload.) Tj ET
+0.2 w
+0.8 w 55 72 105 48 re S
+BT /F2 9 Tf 63 103 Td (Java + Spring) Tj ET
+BT /F1 7 Tf 63 89 Td (Core depth) Tj ET
+1.2 w 160 96 m 185 96 l S
+0.8 w 185 72 105 48 re S
+BT /F2 9 Tf 193 103 Td (Microservices) Tj ET
+BT /F1 7 Tf 193 89 Td (Reliable services) Tj ET
+1.2 w 290 96 m 315 96 l S
+0.8 w 315 72 105 48 re S
+BT /F2 9 Tf 323 103 Td (React + TypeScript) Tj ET
+BT /F1 7 Tf 323 89 Td (Full-stack UI) Tj ET
+1.2 w 420 96 m 445 96 l S
+0.8 w 445 72 105 48 re S
+BT /F2 9 Tf 453 103 Td (AI + RAG) Tj ET
+BT /F1 7 Tf 453 89 Td (Grounded AI) Tj ET
+BT /F2 8 Tf 55 52 Td (THEN: Cloud, CI/CD, observability, system design, portfolio) Tj ET
+0.5 w 42 35 m 570 35 l S
+BT /F1 7 Tf 42 21 Td (Java Backend to Full Stack + AI Roadmap) Tj ET
+BT /F1 7 Tf 520 21 Td (Page 1 of 8) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2008 >>
+stream
+0 G 0 g
+BT /F2 17 Tf 42 750 Td (1. ADVANCED JAVA & ENGINEERING) Tj ET
+1 w 42 718 m 570 718 l S
+BT /F2 10 Tf 42 696 Td (CORE JAVA - strengthen depth expected from an experienced engineer) Tj ET
+BT /F1 8.4 Tf 50 679 Td (- Java 8-21+: lambdas, streams, Optional, records, sealed classes, pattern matching.) Tj ET
+BT /F1 8.4 Tf 50 666 Td (- Collections: List, Set, Map, queues, hashing, equality, ordering, complexity.) Tj ET
+BT /F1 8.4 Tf 50 653 Td (- Generics, annotations, reflection, exception design, immutability.) Tj ET
+BT /F1 8.4 Tf 50 640 Td (- Concurrency: threads, executors, CompletableFuture, synchronization, locks.) Tj ET
+BT /F1 8.4 Tf 50 627 Td (- JVM: memory areas, heap/stack, garbage collection, class loading, profiling.) Tj ET
+BT /F1 8.4 Tf 50 614 Td (- Modern APIs: Date/Time, NIO, virtual threads where appropriate.) Tj ET
+BT /F2 10 Tf 42 593 Td (ENGINEERING FUNDAMENTALS) Tj ET
+BT /F1 8.4 Tf 50 576 Td (- SOLID, clean code, composition, dependency inversion, common design patterns.) Tj ET
+BT /F1 8.4 Tf 50 563 Td (- API design, validation, exception handling, logging, configuration management.) Tj ET
+BT /F1 8.4 Tf 50 550 Td (- Performance: profiling first, reduce allocations, avoid unnecessary complexity.) Tj ET
+BT /F1 8.4 Tf 50 537 Td (- Testing: JUnit 5, Mockito, test boundaries, readable maintainable tests.) Tj ET
+BT /F2 10 Tf 42 516 Td (INTERVIEW PRACTICE) Tj ET
+BT /F1 8.7 Tf 50 499 Td (Be ready to explain HashMap internals, equals/hashCode, stream trade-offs, thread) Tj ET
+BT /F1 8.7 Tf 50 486 Td (safety, deadlocks, CompletableFuture, garbage collection, and practical debugging.) Tj ET
+BT /F2 10 Tf 42 465 Td (DELIVERABLE) Tj ET
+BT /F1 8.7 Tf 50 448 Td (Create a small Java service with unit tests, concurrency-safe processing, structured) Tj ET
+BT /F1 8.7 Tf 50 435 Td (logging, and a short README explaining design decisions.) Tj ET
+0.5 w 42 35 m 570 35 l S
+BT /F1 7 Tf 42 21 Td (Java Backend to Full Stack + AI Roadmap) Tj ET
+BT /F1 7 Tf 520 21 Td (Page 2 of 8) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2066 >>
+stream
+0 G 0 g
+BT /F2 17 Tf 42 750 Td (2. SPRING BOOT, MICROSERVICES & KAFKA) Tj ET
+1 w 42 718 m 570 718 l S
+BT /F2 10 Tf 42 696 Td (SPRING BOOT) Tj ET
+BT /F1 8.4 Tf 50 679 Td (- IoC/DI, bean lifecycle, auto-configuration, profiles, externalized configuration.) Tj ET
+BT /F1 8.4 Tf 50 666 Td (- REST APIs: DTOs, validation, pagination, versioning, consistent error responses.) Tj ET
+BT /F1 8.4 Tf 50 653 Td (- Spring Data JPA/Hibernate: mappings, fetch strategies, N+1, batching, transactions.) Tj ET
+BT /F1 8.4 Tf 50 640 Td (- Spring Security: authentication, authorization, JWT, OAuth2/OIDC, method security.) Tj ET
+BT /F1 8.4 Tf 50 627 Td (- Testing: slice tests, integration tests, Testcontainers.) Tj ET
+BT /F2 10 Tf 42 606 Td (MICROSERVICES) Tj ET
+BT /F1 8.4 Tf 50 589 Td (- API Gateway, service discovery, centralized config, OpenFeign / HTTP clients.) Tj ET
+BT /F1 8.4 Tf 50 576 Td (- Resilience4j: timeouts, retries with backoff, circuit breakers, bulkheads.) Tj ET
+BT /F1 8.4 Tf 50 563 Td (- Distributed tracing, correlation IDs, health checks, metrics, structured logs.) Tj ET
+BT /F1 8.4 Tf 50 550 Td (- Saga, transactional outbox, idempotency, eventual consistency, compensation.) Tj ET
+BT /F1 8.4 Tf 50 537 Td (- Secure service-to-service communication and secrets management.) Tj ET
+BT /F2 10 Tf 42 516 Td (KAFKA) Tj ET
+BT /F1 8.4 Tf 50 499 Td (- Topics, partitions, keys, consumer groups, offsets, ordering, retention.) Tj ET
+BT /F1 8.4 Tf 50 486 Td (- Retries, dead-letter topics, duplicate delivery, idempotent consumers.) Tj ET
+BT /F1 8.4 Tf 50 473 Td (- Schema evolution, event contracts, replay, lag monitoring, back-pressure.) Tj ET
+BT /F2 10 Tf 42 452 Td (DESIGN RULE) Tj ET
+BT /F1 8.7 Tf 50 435 Td (Assume networks fail and messages can be delivered more than once. Design explicit) Tj ET
+BT /F1 8.7 Tf 50 422 Td (timeouts, idempotency, observability, and recovery paths rather than relying on happy paths.) Tj ET
+0.5 w 42 35 m 570 35 l S
+BT /F1 7 Tf 42 21 Td (Java Backend to Full Stack + AI Roadmap) Tj ET
+BT /F1 7 Tf 520 21 Td (Page 3 of 8) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2056 >>
+stream
+0 G 0 g
+BT /F2 17 Tf 42 750 Td (3. REACT, TYPESCRIPT & FULL STACK) Tj ET
+1 w 42 718 m 570 718 l S
+BT /F2 10 Tf 42 696 Td (WEB FOUNDATIONS) Tj ET
+BT /F1 8.4 Tf 50 679 Td (- HTML5 semantics, CSS layout \(Flexbox/Grid\), responsive design, accessibility.) Tj ET
+BT /F1 8.4 Tf 50 666 Td (- JavaScript ES6+: modules, promises, async/await, closures, event loop.) Tj ET
+BT /F1 8.4 Tf 50 653 Td (- TypeScript: types, interfaces, unions, generics, narrowing, strict mode.) Tj ET
+BT /F2 10 Tf 42 632 Td (REACT) Tj ET
+BT /F1 8.4 Tf 50 615 Td (- Components, props, state, events, lists, forms, hooks, effects, custom hooks.) Tj ET
+BT /F1 8.4 Tf 50 602 Td (- React Router, protected routes, Context API, Redux Toolkit when state requires it.) Tj ET
+BT /F1 8.4 Tf 50 589 Td (- TanStack Query for server state, caching, retries, invalidation, loading states.) Tj ET
+BT /F1 8.4 Tf 50 576 Td (- API integration, form validation, error boundaries, reusable components.) Tj ET
+BT /F1 8.4 Tf 50 563 Td (- Performance: memoization when measured, lazy loading, code splitting.) Tj ET
+BT /F1 8.4 Tf 50 550 Td (- Testing: React Testing Library, Vitest/Jest, Playwright for end-to-end flows.) Tj ET
+BT /F2 10 Tf 42 529 Td (FULL STACK DELIVERY) Tj ET
+BT /F1 8.4 Tf 50 512 Td (- Build login and role-based navigation using backend-issued tokens securely.) Tj ET
+BT /F1 8.4 Tf 50 499 Td (- Connect React screens to Spring Boot APIs with validation and useful error states.) Tj ET
+BT /F1 8.4 Tf 50 486 Td (- Handle loading, empty, success, and failure states consistently.) Tj ET
+BT /F1 8.4 Tf 50 473 Td (- Keep secrets on the server; never embed private API keys in browser code.) Tj ET
+BT /F2 10 Tf 42 452 Td (DELIVERABLE) Tj ET
+BT /F1 8.7 Tf 50 435 Td (A responsive React + TypeScript dashboard that authenticates users and manages) Tj ET
+BT /F1 8.7 Tf 50 422 Td (employees, leave requests, or orders through documented Spring Boot APIs.) Tj ET
+0.5 w 42 35 m 570 35 l S
+BT /F1 7 Tf 42 21 Td (Java Backend to Full Stack + AI Roadmap) Tj ET
+BT /F1 7 Tf 520 21 Td (Page 4 of 8) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 3259 >>
+stream
+0 G 0 g
+BT /F2 17 Tf 42 750 Td (4. GENERATIVE AI INTEGRATION) Tj ET
+1 w 42 718 m 570 718 l S
+BT /F2 10 Tf 42 696 Td (FOUNDATIONS) Tj ET
+BT /F1 8.4 Tf 50 679 Td (- Understand LLMs, tokens, context windows, temperature, latency, and cost.) Tj ET
+BT /F1 8.4 Tf 50 666 Td (- Prompt design, system instructions, structured outputs, and schema validation.) Tj ET
+BT /F1 8.4 Tf 50 653 Td (- Tool/function calling, model limitations, hallucinations, privacy, and evaluation.) Tj ET
+BT /F1 8.4 Tf 50 640 Td (- Compare hosted APIs with local models such as Ollama for development/testing.) Tj ET
+BT /F2 10 Tf 42 619 Td (JAVA INTEGRATION) Tj ET
+BT /F1 8.4 Tf 50 602 Td (- Explore Spring AI and LangChain4j for model clients, prompts, tools, and retrieval.) Tj ET
+BT /F1 8.4 Tf 50 589 Td (- Keep model calls behind service interfaces; isolate provider-specific code.) Tj ET
+BT /F1 8.4 Tf 50 576 Td (- Add timeouts, retries, rate limits, fallback behavior, and usage/cost tracking.) Tj ET
+BT /F1 8.4 Tf 50 563 Td (- Validate model output; treat all model output and retrieved text as untrusted input.) Tj ET
+BT /F2 10 Tf 42 542 Td (RAG - RETRIEVAL-AUGMENTED GENERATION) Tj ET
+BT /F1 8.7 Tf 50 525 Td (1. Ingest files and extract text) Tj ET
+BT /F1 8.7 Tf 50 512 Td (2. Clean, split into chunks, attach metadata) Tj ET
+BT /F1 8.7 Tf 50 499 Td (3. Create embeddings and store in a vector database) Tj ET
+BT /F1 8.7 Tf 50 486 Td (4. Retrieve relevant chunks for a user question) Tj ET
+BT /F1 8.7 Tf 50 473 Td (5. Build a grounded prompt and call the LLM) Tj ET
+BT /F1 8.7 Tf 50 460 Td (6. Return an answer with source references) Tj ET
+BT /F2 10 Tf 42 439 Td (VECTOR OPTIONS) Tj ET
+BT /F1 8.7 Tf 50 422 Td (Start with PostgreSQL + pgvector; evaluate Pinecone or another managed vector store) Tj ET
+BT /F1 8.7 Tf 50 409 Td (when scale, operations, or product requirements justify it.) Tj ET
+BT /F2 10 Tf 42 388 Td (AI SAFETY & QUALITY) Tj ET
+BT /F1 8.4 Tf 50 371 Td (- Apply authorization before retrieval; users must only retrieve permitted documents.) Tj ET
+BT /F1 8.4 Tf 50 358 Td (- Defend against prompt injection in uploaded/retrieved content.) Tj ET
+BT /F1 8.4 Tf 50 345 Td (- Do not send secrets or unnecessary personal data to model providers.) Tj ET
+BT /F1 8.4 Tf 50 332 Td (- Evaluate answer relevance, groundedness, refusal behavior, latency, and cost.) Tj ET
+BT /F1 8.4 Tf 50 319 Td (- Add human approval for consequential actions; log safely without exposing secrets.) Tj ET
+0.2 w
+0.8 w 45 100 92 50 re S
+BT /F2 9 Tf 53 133 Td (Documents) Tj ET
+BT /F1 7 Tf 53 119 Td (PDF / DOCX) Tj ET
+0.8 w 175 100 92 50 re S
+BT /F2 9 Tf 183 133 Td (Chunk + embed) Tj ET
+BT /F1 7 Tf 183 119 Td (Metadata) Tj ET
+0.8 w 305 100 92 50 re S
+BT /F2 9 Tf 313 133 Td (Vector store) Tj ET
+BT /F1 7 Tf 313 119 Td (pgvector) Tj ET
+0.8 w 435 100 125 50 re S
+BT /F2 9 Tf 443 133 Td (Retrieve + LLM) Tj ET
+BT /F1 7 Tf 443 119 Td (Answer + citations) Tj ET
+1 w 137 125 m 175 125 l S
+1 w 267 125 m 305 125 l S
+1 w 397 125 m 435 125 l S
+BT /F2 8 Tf 45 78 Td (Apply authorization before retrieval; validate outputs; measure quality, latency, and cost.) Tj ET
+0.5 w 42 35 m 570 35 l S
+BT /F1 7 Tf 42 21 Td (Java Backend to Full Stack + AI Roadmap) Tj ET
+BT /F1 7 Tf 520 21 Td (Page 5 of 8) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 2175 >>
+stream
+0 G 0 g
+BT /F2 17 Tf 42 750 Td (5. DATA, TESTING, CLOUD & OPERATIONS) Tj ET
+1 w 42 718 m 570 718 l S
+BT /F2 10 Tf 42 696 Td (DATA & MESSAGING) Tj ET
+BT /F1 8.4 Tf 50 679 Td (- Oracle and PostgreSQL: joins, indexes, explain plans, transactions, locking.) Tj ET
+BT /F1 8.4 Tf 50 666 Td (- Redis: caching, TTL, invalidation, distributed locks only when justified.) Tj ET
+BT /F1 8.4 Tf 50 653 Td (- MongoDB for document-shaped data; Elasticsearch for search use cases.) Tj ET
+BT /F1 8.4 Tf 50 640 Td (- Kafka: event-driven integration, retries, DLQ, idempotent processing.) Tj ET
+BT /F2 10 Tf 42 619 Td (TESTING PYRAMID) Tj ET
+BT /F1 8.4 Tf 50 602 Td (- Unit: JUnit 5, Mockito; fast feedback on business logic.) Tj ET
+BT /F1 8.4 Tf 50 589 Td (- Integration: Spring Boot tests, Testcontainers, real database/broker dependencies.) Tj ET
+BT /F1 8.4 Tf 50 576 Td (- Contract: verify API/event compatibility between services.) Tj ET
+BT /F1 8.4 Tf 50 563 Td (- UI/E2E: Playwright for critical user journeys.) Tj ET
+BT /F1 8.4 Tf 50 550 Td (- Quality: static analysis, dependency scanning, SonarQube.) Tj ET
+BT /F2 10 Tf 42 529 Td (DEVOPS & CLOUD) Tj ET
+BT /F1 8.4 Tf 50 512 Td (- Git, Maven, Docker, Docker Compose, image optimization.) Tj ET
+BT /F1 8.4 Tf 50 499 Td (- CI/CD with GitHub Actions or Jenkins: build, test, scan, publish, deploy.) Tj ET
+BT /F1 8.4 Tf 50 486 Td (- Kubernetes fundamentals: deployments, services, config, secrets, probes, scaling.) Tj ET
+BT /F1 8.4 Tf 50 473 Td (- AWS: IAM, EC2, S3, RDS, ECR, CloudWatch; understand networking and costs.) Tj ET
+BT /F1 8.4 Tf 50 460 Td (- Terraform basics for repeatable infrastructure.) Tj ET
+BT /F2 10 Tf 42 439 Td (OBSERVABILITY) Tj ET
+BT /F1 8.7 Tf 50 422 Td (Use structured logs, metrics, traces, correlation IDs, dashboards, and alerts.) Tj ET
+BT /F1 8.7 Tf 50 409 Td (Explore Prometheus, Grafana, and OpenTelemetry. Monitor both application health and) Tj ET
+BT /F1 8.7 Tf 50 396 Td (AI-specific metrics such as token use, retrieval quality, latency, and provider errors.) Tj ET
+0.5 w 42 35 m 570 35 l S
+BT /F1 7 Tf 42 21 Td (Java Backend to Full Stack + AI Roadmap) Tj ET
+BT /F1 7 Tf 520 21 Td (Page 6 of 8) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 3257 >>
+stream
+0 G 0 g
+BT /F2 17 Tf 42 750 Td (6. SYSTEM DESIGN & PORTFOLIO PROJECTS) Tj ET
+1 w 42 718 m 570 718 l S
+BT /F2 10 Tf 42 696 Td (SYSTEM DESIGN TOPICS) Tj ET
+BT /F1 8.4 Tf 50 679 Td (- Requirements, API contracts, data models, HLD/LLD, capacity estimates.) Tj ET
+BT /F1 8.4 Tf 50 666 Td (- Monolith vs microservices, gateways, load balancing, horizontal scaling.) Tj ET
+BT /F1 8.4 Tf 50 653 Td (- Caching, database indexing, replication, partitioning, sharding trade-offs.) Tj ET
+BT /F1 8.4 Tf 50 640 Td (- Kafka, event-driven design, consistency, Saga, Outbox, idempotency.) Tj ET
+BT /F1 8.4 Tf 50 627 Td (- Security, rate limiting, fault tolerance, disaster recovery, observability.) Tj ET
+BT /F1 8.4 Tf 50 614 Td (- AI system design: RAG ingestion/retrieval, vector search, evaluation, guardrails.) Tj ET
+BT /F2 10 Tf 42 593 Td (PORTFOLIO PROJECT 1 - AI HR MANAGEMENT) Tj ET
+BT /F1 8.7 Tf 50 576 Td (Spring Boot + React + PostgreSQL. Employee and leave workflows, role-based access,) Tj ET
+BT /F1 8.7 Tf 50 563 Td (AI-assisted resume review, and an HR policy chatbot using RAG with citations.) Tj ET
+BT /F2 10 Tf 42 542 Td (PORTFOLIO PROJECT 2 - DIGITAL BANKING) Tj ET
+BT /F1 8.7 Tf 50 525 Td (Spring Boot microservices + Kafka. Accounts, transfers, audit trail, secure workflows,) Tj ET
+BT /F1 8.7 Tf 50 512 Td (transaction categorization assistant, and carefully controlled anomaly-detection integration.) Tj ET
+BT /F2 10 Tf 42 491 Td (PORTFOLIO PROJECT 3 - AI E-COMMERCE) Tj ET
+BT /F1 8.7 Tf 50 474 Td (React + Spring Boot. Product, inventory, and order services; Kafka events; semantic) Tj ET
+BT /F1 8.7 Tf 50 461 Td (product search and a shopping assistant grounded in product catalog data.) Tj ET
+BT /F2 10 Tf 42 440 Td (PORTFOLIO PROJECT 4 - ENTERPRISE KNOWLEDGE ASSISTANT) Tj ET
+BT /F1 8.7 Tf 50 423 Td (Upload PDF/DOCX, extract and chunk text, embed and index it, retrieve relevant passages,) Tj ET
+BT /F1 8.7 Tf 50 410 Td (answer with source citations, enforce document permissions, and provide a React chat UI.) Tj ET
+BT /F2 10 Tf 42 389 Td (QUALITY BAR FOR EACH PROJECT) Tj ET
+BT /F1 8.7 Tf 50 372 Td (Include architecture diagram, API documentation, database schema, tests, Docker setup,) Tj ET
+BT /F1 8.7 Tf 50 359 Td (CI workflow, deployment notes, screenshots, security decisions, and known limitations.) Tj ET
+0.2 w
+0.8 w 45 118 110 48 re S
+BT /F2 9 Tf 53 149 Td (React UI) Tj ET
+BT /F1 7 Tf 53 135 Td (Web client) Tj ET
+0.8 w 195 118 120 48 re S
+BT /F2 9 Tf 203 149 Td (Spring Boot) Tj ET
+BT /F1 7 Tf 203 135 Td (APIs + security) Tj ET
+0.8 w 355 160 105 48 re S
+BT /F2 9 Tf 363 191 Td (Data layer) Tj ET
+BT /F1 7 Tf 363 177 Td (SQL / Redis) Tj ET
+0.8 w 355 80 105 48 re S
+BT /F2 9 Tf 363 111 Td (Kafka) Tj ET
+BT /F1 7 Tf 363 97 Td (Events) Tj ET
+0.8 w 490 118 80 48 re S
+BT /F2 9 Tf 498 149 Td (AI layer) Tj ET
+BT /F1 7 Tf 498 135 Td (RAG / LLM) Tj ET
+1 w 155 142 m 195 142 l S
+1 w 315 142 m 355 184 l S
+1 w 315 142 m 355 104 l S
+1 w 315 142 m 490 142 l S
+BT /F1 7.5 Tf 45 58 Td (Illustrative portfolio architecture - keep authorization, observability, and failure handling across every boundary.) Tj ET
+0.5 w 42 35 m 570 35 l S
+BT /F1 7 Tf 42 21 Td (Java Backend to Full Stack + AI Roadmap) Tj ET
+BT /F1 7 Tf 520 21 Td (Page 7 of 8) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 2481 >>
+stream
+0 G 0 g
+BT /F2 17 Tf 42 750 Td (7. SIX-MONTH EXECUTION PLAN) Tj ET
+1 w 42 718 m 570 718 l S
+BT /F2 10 Tf 42 696 Td (MONTH 1 - ADVANCED JAVA + SPRING) Tj ET
+BT /F1 8.7 Tf 50 679 Td (Modern Java, concurrency, JVM, Spring Boot depth, security, JPA tuning, REST quality.) Tj ET
+BT /F2 10 Tf 42 658 Td (MONTH 2 - MICROSERVICES + FRONTEND START) Tj ET
+BT /F1 8.7 Tf 50 641 Td (Kafka, resilience, distributed transactions, React, JavaScript, TypeScript, routing.) Tj ET
+BT /F2 10 Tf 42 620 Td (MONTH 3 - FULL STACK DELIVERY) Tj ET
+BT /F1 8.7 Tf 50 603 Td (Complete responsive React application, API integration, state management, UI testing.) Tj ET
+BT /F2 10 Tf 42 582 Td (MONTH 4 - AI INTEGRATION) Tj ET
+BT /F1 8.7 Tf 50 565 Td (LLM APIs, Spring AI / LangChain4j, prompts, tool calling, structured outputs, embeddings.) Tj ET
+BT /F2 10 Tf 42 544 Td (MONTH 5 - RAG + PRODUCTION) Tj ET
+BT /F1 8.7 Tf 50 527 Td (Vector database, document ingestion, citations, authorization, Docker, AWS, CI/CD.) Tj ET
+BT /F2 10 Tf 42 506 Td (MONTH 6 - SYSTEM DESIGN + PORTFOLIO + INTERVIEWS) Tj ET
+BT /F1 8.7 Tf 50 489 Td (Polish two strong projects, add diagrams/tests/deployment, practice design and scenario) Tj ET
+BT /F1 8.7 Tf 50 476 Td (questions, revise resume and GitHub profile, rehearse project explanations.) Tj ET
+BT /F2 10 Tf 42 455 Td (RECOMMENDED WEEKLY RHYTHM) Tj ET
+BT /F1 8.4 Tf 50 438 Td (- 4 days: learn one topic and implement a small feature.) Tj ET
+BT /F1 8.4 Tf 50 425 Td (- 1 day: testing, refactoring, and documentation.) Tj ET
+BT /F1 8.4 Tf 50 412 Td (- 1 day: system design and interview practice.) Tj ET
+BT /F1 8.4 Tf 50 399 Td (- 1 day: review, catch up, or rest.) Tj ET
+BT /F2 10 Tf 42 378 Td (INTERVIEW CHECKLIST) Tj ET
+BT /F1 8.7 Tf 50 361 Td (Java internals/concurrency | Spring transactions/security | microservice failures) Tj ET
+BT /F1 8.7 Tf 50 348 Td (Kafka duplicates/retries | SQL tuning | React hooks/state | JWT security) Tj ET
+BT /F1 8.7 Tf 50 335 Td (RAG/hallucinations/evaluation | cloud deployment/monitoring | end-to-end system design.) Tj ET
+BT /F2 10 Tf 42 314 Td (FINAL PRIORITY) Tj ET
+BT /F1 8.7 Tf 50 297 Td (Do not try to become an ML researcher or train an LLM from scratch. Focus on building) Tj ET
+BT /F1 8.7 Tf 50 284 Td (reliable business applications that integrate AI safely, securely, and measurably.) Tj ET
+0.5 w 42 35 m 570 35 l S
+BT /F1 7 Tf 42 21 Td (Java Backend to Full Stack + AI Roadmap) Tj ET
+BT /F1 7 Tf 520 21 Td (Page 8 of 8) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000163 00000 n 
+0000000233 00000 n 
+0000000308 00000 n 
+0000002850 00000 n 
+0000002986 00000 n 
+0000005045 00000 n 
+0000005181 00000 n 
+0000007298 00000 n 
+0000007435 00000 n 
+0000009543 00000 n 
+0000009681 00000 n 
+0000012992 00000 n 
+0000013130 00000 n 
+0000015357 00000 n 
+0000015495 00000 n 
+0000018804 00000 n 
+0000018942 00000 n 
+0000021475 00000 n 
+trailer
+<< /Size 21 /Root 1 0 R >>
+startxref
+21613
+%%EOF
