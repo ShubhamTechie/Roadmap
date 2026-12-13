@@ -1,0 +1,595 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1659 >>
+stream
+BT
+45 790 Td
+11 TL
+/F1 15 Tf
+(CORE AND ADVANCED JAVA) Tj
+T*
+/F1 8.5 Tf
+(Complete topic checklist | 28 sections) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(1. Java Basics) Tj
+T*
+/F1 8.5 Tf
+(JDK, JRE, JVM and bytecode; main method; primitive and reference types; variables,) Tj
+T*
+/F1 8.5 Tf
+(literals and scope; type casting and conversions; operators and precedence;) Tj
+T*
+/F1 8.5 Tf
+(if/switch/loops; arrays and varargs; command-line arguments; wrapper classes,) Tj
+T*
+/F1 8.5 Tf
+(autoboxing/unboxing; enums; var.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(2. Object-Oriented Programming) Tj
+T*
+/F1 8.5 Tf
+(Classes and objects; constructors and constructor chaining; this and super;) Tj
+T*
+/F1 8.5 Tf
+(encapsulation; inheritance; compile-time and runtime polymorphism; overloading and) Tj
+T*
+/F1 8.5 Tf
+(overriding; abstraction; interfaces including default/static methods; association,) Tj
+T*
+/F1 8.5 Tf
+(aggregation and composition; access modifiers; static and final; nested, static nested) Tj
+T*
+/F1 8.5 Tf
+(and inner classes.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(3. Object Class Methods) Tj
+T*
+/F1 8.5 Tf
+(equals and hashCode contract; toString; clone and Cloneable; getClass; finalize as a) Tj
+T*
+/F1 8.5 Tf
+(deprecated concept; shallow versus deep copy; == versus equals; writing correct equality) Tj
+T*
+/F1 8.5 Tf
+(for domain objects.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(4. Strings and Regular Expressions) Tj
+T*
+/F1 8.5 Tf
+(String immutability and string pool; String, StringBuilder and StringBuffer; intern;) Tj
+T*
+/F1 8.5 Tf
+(common String methods; regex syntax; Pattern and Matcher; text blocks.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 8.5 Tf
+(Page 1 of 7) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1584 >>
+stream
+BT
+45 790 Td
+11 TL
+/F1 15 Tf
+(CORE AND ADVANCED JAVA - TOPIC CHECKLIST) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(5. Exception Handling) Tj
+T*
+/F1 8.5 Tf
+(Throwable, Error and Exception; checked and unchecked exceptions; try/catch/finally;) Tj
+T*
+/F1 8.5 Tf
+(multi-catch; throw and throws; custom exceptions; propagation; try-with-resources;) Tj
+T*
+/F1 8.5 Tf
+(AutoCloseable and Closeable; exception-handling best practices.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(6. Collections Framework) Tj
+T*
+/F1 8.5 Tf
+(Collection hierarchy; List, Set, Queue, Deque and Map; ArrayList, LinkedList, Vector,) Tj
+T*
+/F1 8.5 Tf
+(HashSet, LinkedHashSet, TreeSet, HashMap, LinkedHashMap, TreeMap and PriorityQueue;) Tj
+T*
+/F1 8.5 Tf
+(Iterator and ListIterator; Comparable and Comparator; fail-fast, weakly consistent and) Tj
+T*
+/F1 8.5 Tf
+(snapshot iterators; immutable collections; Collections and Arrays utilities.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(7. HashMap Internals) Tj
+T*
+/F1 8.5 Tf
+(hashing and hash spreading; buckets and index calculation; collisions and linked-list) Tj
+T*
+/F1 8.5 Tf
+(chaining; load factor and capacity; resizing; treeification; equals/hashCode contract;) Tj
+T*
+/F1 8.5 Tf
+(mutable keys; HashMap versus ConcurrentHashMap.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(8. Generics) Tj
+T*
+/F1 8.5 Tf
+(Generic classes, methods and interfaces; type parameters; bounded type parameters;) Tj
+T*
+/F1 8.5 Tf
+(upper/lower wildcards; PECS; type erasure; raw types; generic restrictions and common) Tj
+T*
+/F1 8.5 Tf
+(compile-time errors.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 8.5 Tf
+(Page 2 of 7) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1414 >>
+stream
+BT
+45 790 Td
+11 TL
+/F1 15 Tf
+(CORE AND ADVANCED JAVA - TOPIC CHECKLIST) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(9. Java I/O and NIO) Tj
+T*
+/F1 8.5 Tf
+(Byte streams and character streams; InputStream/OutputStream and Reader/Writer;) Tj
+T*
+/F1 8.5 Tf
+(buffering; File, Path and Files; NIO.2; serialization, Serializable, transient and) Tj
+T*
+/F1 8.5 Tf
+(Externalizable; channels and buffers; memory-mapped files.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(10. Java 8 Features) Tj
+T*
+/F1 8.5 Tf
+(Lambda expressions; functional interfaces; method references; default and static) Tj
+T*
+/F1 8.5 Tf
+(interface methods; Stream API; Optional; Map compute/merge methods; java.time date/time) Tj
+T*
+/F1 8.5 Tf
+(API.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(11. Stream API) Tj
+T*
+/F1 8.5 Tf
+(Stream creation; intermediate and terminal operations; lazy evaluation;) Tj
+T*
+/F1 8.5 Tf
+(filter/map/flatMap; sorting and distinct; reduce; collectors and grouping; primitive) Tj
+T*
+/F1 8.5 Tf
+(streams; parallel streams and their trade-offs.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(12. Optional) Tj
+T*
+/F1 8.5 Tf
+(Optional.of, ofNullable and empty; map, flatMap, filter, orElse, orElseGet and) Tj
+T*
+/F1 8.5 Tf
+(orElseThrow; avoiding get misuse; when Optional is appropriate; why it is generally not) Tj
+T*
+/F1 8.5 Tf
+(used for entity fields, method parameters or serialization contracts.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 8.5 Tf
+(Page 3 of 7) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1314 >>
+stream
+BT
+45 790 Td
+11 TL
+/F1 15 Tf
+(CORE AND ADVANCED JAVA - TOPIC CHECKLIST) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(13. Date and Time API) Tj
+T*
+/F1 8.5 Tf
+(LocalDate, LocalTime, LocalDateTime, ZonedDateTime and Instant; Duration and Period;) Tj
+T*
+/F1 8.5 Tf
+(DateTimeFormatter; time zones and UTC; conversion to and from legacy Date/Calendar.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(14. Multithreading Fundamentals) Tj
+T*
+/F1 8.5 Tf
+(Process versus thread; thread lifecycle and states; Thread, Runnable, Callable and) Tj
+T*
+/F1 8.5 Tf
+(Future; start versus run; sleep, join and yield; daemon threads; interruption; race) Tj
+T*
+/F1 8.5 Tf
+(conditions; thread safety and visibility.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(15. Synchronization and Locks) Tj
+T*
+/F1 8.5 Tf
+(synchronized methods/blocks and intrinsic monitors; object/class locks; ReentrantLock,) Tj
+T*
+/F1 8.5 Tf
+(fairness and tryLock; read/write locks and StampedLock; deadlock, livelock and) Tj
+T*
+/F1 8.5 Tf
+(starvation; lock selection.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(16. Thread Communication and Coordination) Tj
+T*
+/F1 8.5 Tf
+(wait, notify and notifyAll; wait versus sleep; guarded blocks; producer-consumer;) Tj
+T*
+/F1 8.5 Tf
+(CountDownLatch, CyclicBarrier, Semaphore, Phaser and Exchanger.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 8.5 Tf
+(Page 4 of 7) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 1369 >>
+stream
+BT
+45 790 Td
+11 TL
+/F1 15 Tf
+(CORE AND ADVANCED JAVA - TOPIC CHECKLIST) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(17. Java Memory Model) Tj
+T*
+/F1 8.5 Tf
+(Visibility, atomicity and ordering; happens-before; volatile; instruction reordering and) Tj
+T*
+/F1 8.5 Tf
+(memory barriers; safe publication; immutability; double-checked locking.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(18. Atomics and Concurrent Collections) Tj
+T*
+/F1 8.5 Tf
+(CAS; AtomicInteger, AtomicLong and AtomicReference; LongAdder and LongAccumulator;) Tj
+T*
+/F1 8.5 Tf
+(ConcurrentHashMap; CopyOnWriteArrayList/Set; concurrent queues; BlockingQueue variants;) Tj
+T*
+/F1 8.5 Tf
+(ConcurrentSkipListMap.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(19. Executor Framework) Tj
+T*
+/F1 8.5 Tf
+(Executor and ExecutorService; ScheduledExecutorService; ThreadPoolExecutor and) Tj
+T*
+/F1 8.5 Tf
+(ForkJoinPool; pool sizing; work queues; keep-alive; ThreadFactory; rejection policies;) Tj
+T*
+/F1 8.5 Tf
+(graceful shutdown and awaitTermination.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(20. CompletableFuture) Tj
+T*
+/F1 8.5 Tf
+(supplyAsync and runAsync; thenApply, thenAccept and thenRun; thenCompose and) Tj
+T*
+/F1 8.5 Tf
+(thenCombine; allOf and anyOf; exception handling; custom executors; timeouts; parallel) Tj
+T*
+/F1 8.5 Tf
+(API aggregation; avoiding unnecessary blocking.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 8.5 Tf
+(Page 5 of 7) Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 1263 >>
+stream
+BT
+45 790 Td
+11 TL
+/F1 15 Tf
+(CORE AND ADVANCED JAVA - TOPIC CHECKLIST) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(21. JVM Architecture) Tj
+T*
+/F1 8.5 Tf
+(Class loaders; runtime data areas; heap, Java stacks, PC registers, native method stacks) Tj
+T*
+/F1 8.5 Tf
+(and Metaspace; interpreter; JIT compiler; JNI.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(22. Class Loading) Tj
+T*
+/F1 8.5 Tf
+(Bootstrap, platform and application class loaders; parent delegation; loading, linking) Tj
+T*
+/F1 8.5 Tf
+(and initialization phases; class initialization; custom class loaders.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(23. Garbage Collection) Tj
+T*
+/F1 8.5 Tf
+(Object reachability and reference types; generational and region-based collection;) Tj
+T*
+/F1 8.5 Tf
+(minor/major/full GC terminology; stop-the-world pauses; G1, ZGC and Shenandoah; GC) Tj
+T*
+/F1 8.5 Tf
+(tuning; memory leaks; heap dumps and GC logs.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(24. Reflection and Annotations) Tj
+T*
+/F1 8.5 Tf
+(Class, Method, Field and Constructor APIs; dynamic invocation; custom annotations;) Tj
+T*
+/F1 8.5 Tf
+(retention policies and targets; dynamic proxies; framework use cases; security and) Tj
+T*
+/F1 8.5 Tf
+(performance considerations.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 8.5 Tf
+(Page 6 of 7) Tj
+ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 1575 >>
+stream
+BT
+45 790 Td
+11 TL
+/F1 15 Tf
+(CORE AND ADVANCED JAVA - TOPIC CHECKLIST) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(25. Design Patterns) Tj
+T*
+/F1 8.5 Tf
+(Singleton, Factory Method, Abstract Factory, Builder and Prototype; Adapter, Decorator,) Tj
+T*
+/F1 8.5 Tf
+(Facade and Proxy; Strategy, Observer, Template Method, Command, Chain of Responsibility,) Tj
+T*
+/F1 8.5 Tf
+(State and Iterator; MVC and dependency injection.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(26. Java 9+ and Modern Java) Tj
+T*
+/F1 8.5 Tf
+(JPMS modules; var; private interface methods; collection factory methods; JShell;) Tj
+T*
+/F1 8.5 Tf
+(Process API; HTTP Client; switch expressions; text blocks; records; pattern matching;) Tj
+T*
+/F1 8.5 Tf
+(sealed classes; virtual threads; structured concurrency concepts.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(27. Java Security) Tj
+T*
+/F1 8.5 Tf
+(KeyStore and certificates; TLS; encryption versus hashing; password hashing;) Tj
+T*
+/F1 8.5 Tf
+(SecureRandom; input validation; SQL injection prevention; deserialization risks;) Tj
+T*
+/F1 8.5 Tf
+(sensitive-data logging; JWT fundamentals; OWASP awareness.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 10 Tf
+(28. Performance, Profiling and Debugging) Tj
+T*
+/F1 8.5 Tf
+(Big-O analysis; CPU and memory profiling; heap and thread dumps; JFR and JMC; JConsole) Tj
+T*
+/F1 8.5 Tf
+(and VisualVM; memory leaks; CPU hotspots; lock contention; connection-pool tuning; GC) Tj
+T*
+/F1 8.5 Tf
+(logs; caching; allocation reduction; efficient String/collection usage; JMH) Tj
+T*
+/F1 8.5 Tf
+(benchmarking.) Tj
+T*
+/F1 8.5 Tf
+() Tj
+T*
+/F1 8.5 Tf
+(Page 7 of 7) Tj
+ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 16 0 R >>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000155 00000 n 
+0000000225 00000 n 
+0000001936 00000 n 
+0000002062 00000 n 
+0000003698 00000 n 
+0000003824 00000 n 
+0000005290 00000 n 
+0000005416 00000 n 
+0000006783 00000 n 
+0000006911 00000 n 
+0000008333 00000 n 
+0000008461 00000 n 
+0000009777 00000 n 
+0000009905 00000 n 
+0000011533 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R >>
+startxref
+11661
+%%EOF
